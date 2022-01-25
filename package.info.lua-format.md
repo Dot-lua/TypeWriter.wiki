@@ -1,4 +1,4 @@
-This page of the wiki explains how you can edit your package.lua file
+This page of the wiki explains how you can edit your package.info.lua file
 
 | Key          	| Value  	| Description                                  	|
 |--------------	|--------	|----------------------------------------------	|
